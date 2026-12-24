@@ -1,0 +1,4 @@
+.DS_Store
+extension/data/*
+!extension/data/digits.json
+!extension/data/digits.bin

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Tavern Lens · réglages</title>
+<style>
+  body{font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;padding:16px 20px;max-width:520px;color:#1d1a16;background:#fbf8f2}
+  h1{font-size:17px;margin:0 0 4px}
+  p.sub{margin:0 0 12px;color:#6b5f4c;font-size:12px}
+  .grp{margin:14px 0 2px;color:#8a6d3b;font-size:11px;text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+  .row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:5px 0;border-bottom:1px solid #eee5d6;cursor:pointer}
+  .rg{display:flex;align-items:center;gap:8px}
+  input[type=range]{width:180px;accent-color:#a8812f}
+  input[type=checkbox]{accent-color:#a8812f;width:16px;height:16px}
+  output{min-width:50px;text-align:right;font-variant-numeric:tabular-nums;color:#6b4f1d}
+  .keys{margin-top:16px;display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13px;color:#4a4033}
+  kbd{font:12px ui-monospace,Menlo,monospace}
+  .foot{margin-top:16px;display:flex;justify-content:space-between;align-items:center}
+  button{font:inherit;padding:4px 12px;border:1px solid #a8812f;background:#fff;border-radius:6px;cursor:pointer}
+  #saved{color:#3b7a3b;font-size:12px;opacity:0;transition:opacity .3s}
+</style>
+</head>
+<body>
+<h1 id="title"></h1>
+<p class="sub" id="privacy"></p>
+<div id="form"></div>
+<div class="keys" id="keys"></div>
+<div class="foot"><button id="reset" type="button"></button><span id="saved"></span></div>
+<div id="credit" style="margin-top:12px;color:#888;font-size:12px"></div>
+<script src="settings.js"></script>
+<script src="options.js"></script>
+</body>
+</html>
